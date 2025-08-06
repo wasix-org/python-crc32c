@@ -26,7 +26,7 @@ try:
     implementation = "c"
 except ImportError as exc:
     from google_crc32c import python as impl  # type: ignore
-    warnings.warn(_SLOW_CRC32C_WARNING, RuntimeWarning)
+    # warnings.warn(_SLOW_CRC32C_WARNING, RuntimeWarning)
     implementation = "python"
 
 extend = impl.extend
